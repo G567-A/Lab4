@@ -1,0 +1,21 @@
+{% autoescape true %}
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Привітання</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+        .note { color: #555; font-style: italic; }
+        a { display: inline-block; margin-top: 12px; color: #0066cc; }
+    </style>
+</head>
+<body>
+    <h1>Вітаємо, {{ name }}!</h1>
+    <p>Цю сторінку сформовано на сервері з шаблону Jinja2.</p>
+    <p class="note">Лабораторна робота №4: робота з Flask та шаблонізатором Jinja2.</p>
+    <a href="{{ url_for('index') }}">На головну</a>
+</body>
+</html>
+{% endautoescape %}
